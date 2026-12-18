@@ -15,7 +15,7 @@ load_dotenv()
 # Constants
 MAIN_KEY = base64.b64decode('ND4hP0QgTSo0VSs6VCQgLjQ=')
 MAIN_IV = base64.b64decode('dHJ1MSplTiF0SUMuYn1qfg==')
-RELEASE_VERSION = "OB55"
+RELEASE_VERSION = "OB56"
 
 # MongoDB connection
 MONGO_URI = os.getenv("MONGO_URI")
