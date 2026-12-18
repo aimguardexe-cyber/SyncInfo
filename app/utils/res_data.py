@@ -13,7 +13,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 # Constants
-MAIN_KEY = base64.b64decode('ND4hP0QgTSo0VSs6VCQgLjQ=')
+MAIN_KEY = base64.b64decode('ND4hP0RNRio0VSs6VCQuNA==')
 MAIN_IV = base64.b64decode('dHJ1MSplTiF0SUMuYn1qfg==')
 RELEASE_VERSION = "OB56"
 
