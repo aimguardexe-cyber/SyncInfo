@@ -13,8 +13,8 @@ from dotenv import load_dotenv
 load_dotenv()
 
 # Constants
-MAIN_KEY = base64.b64decode('WWcmdGMlREV1aDYlWmNeOA==')
-MAIN_IV = base64.b64decode('Nm95WkRyMjJFM3ljaGpNJQ==')
+MAIN_KEY = base64.b64decode('ND4hP0QgTSo0VSs6VCQgLjQ=')
+MAIN_IV = base64.b64decode('dHJ1MSplTiF0SUMuYn1qfg==')
 RELEASE_VERSION = "OB55"
 
 # MongoDB connection
